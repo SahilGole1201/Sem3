@@ -1,0 +1,2 @@
+This is the first line in example.txt
+This is a second line — edited later
